@@ -1,0 +1,520 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    line-height: 1.6;
+    color: #333;
+    background-color: #f8f9fa;
+}
+
+.container {
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+/* Header */
+header {
+    background-color: #fff;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    padding: 15px 0;
+}
+
+header .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    display: flex;
+    align-items: baseline;
+    gap: 8px;
+}
+
+.logo h1 {
+    font-size: 1.8rem;
+    color: #2563eb;
+}
+
+.year {
+    background-color: #2563eb;
+    color: white;
+    padding: 2px 8px;
+    border-radius: 4px;
+    font-size: 0.9rem;
+    font-weight: bold;
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+    gap: 30px;
+}
+
+nav a {
+    text-decoration: none;
+    color: #555;
+    font-weight: 500;
+    transition: color 0.2s;
+}
+
+nav a:hover {
+    color: #2563eb;
+}
+
+.btn-register {
+    background-color: #2563eb;
+    color: white;
+    padding: 8px 16px;
+    border-radius: 6px;
+}
+
+.mobile-menu-btn {
+    display: none;
+    background: none;
+    border: none;
+    font-size: 1.5rem;
+    color: #2563eb;
+    cursor: pointer;
+}
+
+/* Hero */
+.hero {
+    padding: 80px 0 60px;
+}
+
+.hero .container {
+    display: flex;
+    align-items: center;
+    gap: 40px;
+}
+
+.hero-content {
+    flex: 1;
+}
+
+.hero h2 {
+    font-size: 2.8rem;
+    line-height: 1.2;
+    margin-bottom: 20px;
+    color: #1e293b;
+}
+
+.hero-date {
+    font-size: 1.3rem;
+    color: #2563eb;
+    font-weight: 600;
+    margin-bottom: 15px;
+}
+
+.hero-desc {
+    font-size: 1.1rem;
+    color: #64748b;
+    margin-bottom: 30px;
+    max-width: 600px;
+}
+
+.btn-hero {
+    display: inline-block;
+    background-color: #2563eb;
+    color: white;
+    padding: 14px 28px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 1.1rem;
+    transition: background-color 0.3s;
+}
+
+.btn-hero:hover {
+    background-color: #1d4ed8;
+}
+
+.hero-image {
+    flex: 1;
+    position: relative;
+    height: 300px;
+}
+
+.image-placeholder {
+    position: relative;
+    width: 100%;
+    height: 100%;
+}
+
+.circle {
+    position: absolute;
+    border-radius: 50%;
+    background-color: #e0e7ff;
+}
+
+.circle:nth-child(1) {
+    width: 150px;
+    height: 150px;
+    top: 20px;
+    right: 40px;
+}
+
+.circle:nth-child(2) {
+    width: 120px;
+    height: 120px;
+    bottom: 30px;
+    right: 10px;
+    background-color: #dbeafe;
+}
+
+.circle:nth-child(3) {
+    width: 100px;
+    height: 100px;
+    top: 100px;
+    left: 30px;
+    background-color: #bfdbfe;
+}
+
+/* Sections */
+.section {
+    padding: 80px 0;
+}
+
+.section h3 {
+    font-size: 2.2rem;
+    margin-bottom: 20px;
+    color: #1e293b;
+    text-align: center;
+}
+
+.section > .container > p {
+    text-align: center;
+    max-width: 700px;
+    margin: 0 auto 40px;
+    color: #64748b;
+    font-size: 1.1rem;
+}
+
+.about .details {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    margin-top: 50px;
+    flex-wrap: wrap;
+}
+
+.detail-card {
+    background: white;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+    text-align: center;
+    flex: 1;
+    min-width: 200px;
+    max-width: 300px;
+}
+
+.detail-card i {
+    font-size: 2.5rem;
+    color: #2563eb;
+    margin-bottom: 15px;
+}
+
+.detail-card h4 {
+    margin-bottom: 10px;
+    color: #1e293b;
+}
+
+/* Programme */
+.dark {
+    background-color: #1e293b;
+    color: white;
+}
+
+.dark h3, .dark h4, .dark p {
+    color: white;
+}
+
+.themes {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    justify-content: center;
+    margin: 40px 0;
+}
+
+.theme {
+    background-color: #334155;
+    padding: 12px 20px;
+    border-radius: 50px;
+    font-weight: 500;
+    transition: transform 0.2s;
+}
+
+.theme:hover {
+    transform: translateY(-3px);
+    background-color: #3c4a60;
+}
+
+.schedule {
+    background-color: #0f172a;
+    padding: 30px;
+    border-radius: 10px;
+    max-width: 600px;
+    margin: 50px auto 0;
+}
+
+.schedule h4 {
+    margin-bottom: 20px;
+    font-size: 1.4rem;
+}
+
+.schedule ul {
+    list-style: none;
+}
+
+.schedule li {
+    padding: 10px 0;
+    border-bottom: 1px solid #334155;
+}
+
+.schedule li:last-child {
+    border-bottom: none;
+}
+
+/* Pourquoi */
+.reasons {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 30px;
+    margin-top: 50px;
+}
+
+.reason {
+    background: white;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+}
+
+.reason-icon {
+    font-size: 2.5rem;
+    margin-bottom: 15px;
+}
+
+.reason h4 {
+    margin-bottom: 10px;
+    color: #1e293b;
+}
+
+/* Inscription */
+.register .container {
+    display: flex;
+    align-items: center;
+    gap: 60px;
+}
+
+.register-content {
+    flex: 1;
+}
+
+.register-form {
+    flex: 1;
+    background: white;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+}
+
+.counter {
+    background-color: #dcfce7;
+    color: #166534;
+    padding: 15px;
+    border-radius: 8px;
+    margin: 25px 0;
+    text-align: center;
+}
+
+#count {
+    font-size: 2rem;
+    font-weight: bold;
+}
+
+.form-group {
+    margin-bottom: 20px;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: 500;
+}
+
+.form-group input, .form-group select {
+    width: 100%;
+    padding: 12px 15px;
+    border: 1px solid #cbd5e1;
+    border-radius: 6px;
+    font-family: inherit;
+    font-size: 1rem;
+}
+
+.btn-submit {
+    width: 100%;
+    background-color: #10b981;
+    color: white;
+    border: none;
+    padding: 15px;
+    border-radius: 6px;
+    font-size: 1.1rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.btn-submit:hover {
+    background-color: #0da271;
+}
+
+.form-note {
+    font-size: 0.9rem;
+    color: #64748b;
+    margin-top: 15px;
+    text-align: center;
+}
+
+/* Footer */
+footer {
+    background-color: #0f172a;
+    color: white;
+    padding: 50px 0 20px;
+}
+
+footer .container {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 40px;
+    margin-bottom: 40px;
+}
+
+.footer-logo h3 {
+    color: white;
+    margin-bottom: 15px;
+}
+
+.footer-links h4 {
+    margin-bottom: 20px;
+}
+
+.social {
+    display: flex;
+    gap: 15px;
+    margin-bottom: 25px;
+}
+
+.social a {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 40px;
+    height: 40px;
+    background-color: #334155;
+    border-radius: 50%;
+    color: white;
+    text-decoration: none;
+    transition: background-color 0.3s;
+}
+
+.social a:hover {
+    background-color: #475569;
+}
+
+.contact p {
+    margin-bottom: 10px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.footer-bottom {
+    text-align: center;
+    padding-top: 20px;
+    border-top: 1px solid #334155;
+    color: #94a3b8;
+    font-size: 0.9rem;
+}
+
+.footer-bottom a {
+    color: #cbd5e1;
+    text-decoration: none;
+}
+
+.footer-bottom a:hover {
+    text-decoration: underline;
+}
+
+/* Responsive */
+@media (max-width: 992px) {
+    .hero .container {
+        flex-direction: column;
+        text-align: center;
+    }
+    
+    .hero h2 {
+        font-size: 2.3rem;
+    }
+    
+    .register .container {
+        flex-direction: column;
+    }
+}
+
+@media (max-width: 768px) {
+    nav {
+        display: none;
+    }
+    
+    .mobile-menu-btn {
+        display: block;
+    }
+    
+    .hero h2 {
+        font-size: 2rem;
+    }
+    
+    .section h3 {
+        font-size: 1.8rem;
+    }
+    
+    footer .container {
+        flex-direction: column;
+    }
+}
+
+/* Animations */
+.fade-in {
+    opacity: 0;
+    transform: translateY(20px);
+    animation: fadeIn 1s forwards;
+}
+
+@keyframes fadeIn {
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.theme, .detail-card, .reason {
+    transition: transform 0.3s;
+}
+
+.theme:hover, .detail-card:hover, .reason:hover {
+    transform: translateY(-5px);
+}

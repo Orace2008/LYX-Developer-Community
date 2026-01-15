@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LYX DevConnect 2026 - Événement Tech en Ligne</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <div class="logo">
+                <h1>LYX DevConnect</h1>
+                <span class="year">2026</span>
+            </div>
+            <nav>
+                <ul>
+                    <li><a href="#about">Événement</a></li>
+                    <li><a href="#programme">Programme</a></li>
+                    <li><a href="#why">Pourquoi venir</a></li>
+                    <li><a href="#register" class="btn-register">S'inscrire</a></li>
+                </ul>
+            </nav>
+            <button class="mobile-menu-btn">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="container">
+                <div class="hero-content fade-in">
+                    <h2>Connecter les esprits, construire demain.</h2>
+                    <p class="hero-date">15 Février 2026 | 100% en ligne</p>
+                    <p class="hero-desc">Rejoins la plus grande communauté tech en ligne pour échanger, apprendre et créer des connexions qui comptent.</p>
+                    <a href="#register-form" class="btn-hero">Réserver ma place</a>
+                </div>
+            </div>
+        </section>
+
+        <section id="about" class="section about">
+            <div class="container">
+                <h3>Un événement pour tous les passionnés du numérique</h3>
+                <p>LYX DevConnect rassemble développeurs, designers, entrepreneurs et curieux autour des technologies qui façonnent notre futur. Trois jours de conférences, workshops et networking dans une ambiance bienveillante.</p>
+                <div class="details">
+                    <div class="detail-card">
+                        <i class="fas fa-video"></i>
+                        <h4>En ligne</h4>
+                        <p>Accessible depuis chez toi, sur Zoom et Discord.</p>
+                    </div>
+                    <div class="detail-card">
+                        <i class="fas fa-users"></i>
+                        <h4>+1000 participants</h4>
+                        <p>Une communauté active et diversifiée.</p>
+                    </div>
+                    <div class="detail-card">
+                        <i class="fas fa-microphone"></i>
+                        <h4>20+ intervenants</h4>
+                        <p>Des experts du secteur partagent leur savoir.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="programme" class="section programme dark">
+            <div class="container">
+                <h3>Thématiques abordées</h3>
+                <p>Des sujets variés pour couvrir l'écosystème tech actuel.</p>
+                <div class="themes">
+                    <div class="theme">Intelligence Artificielle</div>
+                    <div class="theme">Web3 & Blockchain</div>
+                    <div class="theme">Design UX/UI</div>
+                    <div class="theme">Développement Web</div>
+                    <div class="theme">Mobile & Apps</div>
+                    <div class="theme">Data Science</div>
+                    <div class="theme">Cybersécurité</div>
+                    <div class="theme">Tech & Écologie</div>
+                </div>
+                <div class="schedule">
+                    <h4>Programme de la journée</h4>
+                    <ul>
+                        <li><strong>10h-12h:</strong> Conférences principales</li>
+                        <li><strong>14h-16h:</strong> Débat instructif</li>
+                        <li><strong>16h-18h:</strong> Tables rondes & networking</li>
+                        <li><strong>20h-22h:</strong> Séance de questions/réponses</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <section id="why" class="section why">
+            <div class="container">
+                <h3>Pourquoi participer ?</h3>
+                <div class="reasons">
+                    <div class="reason">
+                        <div class="reason-icon"></div>
+                        <h4>Apprendre des meilleurs</h4>
+                        <p>Des intervenants expérimentés partagent leurs retours d'expérience concrets.</p>
+                    </div>
+                    <div class="reason">
+                        <div class="reason-icon"></div>
+                        <h4>Élargir ton réseau</h4>
+                        <p>Rencontre des professionnels et passionnés de toute la francophonie.</p>
+                    </div>
+                    <div class="reason">
+                        <div class="reason-icon"></div>
+                        <h4>Découvrir des opportunités</h4>
+                        <p>Certaines startups participantes recrutent directement lors de l'événement.</p>
+                    </div>
+                    <div class="reason">
+                        <div class="reason-icon"></div>
+                        <h4>Restez à jour</h4>
+                        <p>Les technologies évoluent vite, c'est l'occasion de voir les tendances émergentes.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="register" class="section register">
+            <div class="container">
+                <div class="register-content">
+                    <h3>Inscription gratuite</h3>
+                    <p>Les places sont limitées même si l'événement est en ligne. Réserve la tienne maintenant.</p>
+                    <div class="counter">
+                        <p><span id="count">0000</span> personnes déjà inscrites</p>
+                    </div>
+                </div>
+                <form id="register-form" class="register-form">
+                    <h4>Formulaire d'inscription</h4>
+                    <div class="form-group">
+                        <label for="name">Nom complet</label>
+                        <input type="text" id="name" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email</label>
+                        <input type="email" id="email" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="role">Tu es plutôt...</label>
+                        <select id="role">
+                            <option value="dev">Développeur/Développeuse</option>
+                            <option value="designer">Designer</option>
+                            <option value="entrepreneur">Entrepreneur</option>
+                            <option value="student">Étudiant</option>
+                            <option value="other">Autre</option>
+                        </select>
+                    </div>
+                    <button type="submit" class="btn-submit">Confirmer mon inscription</button>
+                    <p class="form-note">Un lien de connexion te sera envoyé par email quelques jours avant l'événement.</p>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <div class="footer-logo">
+                <h3>LYX Developer Community</h3>
+                <p>Communauté de développeurs et passionnés de tech.</p>
+            </div>
+            <div class="footer-links">
+                <h4>Nous suivre</h4>
+                <div class="social">
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                    <a href="#"><i class="fab fa-linkedin"></i></a>
+                </div>
+                <div class="contact">
+                    <p><i class="fas fa-envelope"></i> contact@lyx-devconnect.org</p>
+                    <p><i class="fas fa-globe"></i> www.lyx-devconnect.org</p>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 LYX Developer Community. Tous droits réservés.</p>
+            <p><a href="#">Mentions légales</a> | <a href="#">Politique de confidentialité</a></p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
